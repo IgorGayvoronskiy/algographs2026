@@ -1,0 +1,58 @@
+[
+  {
+    "path": "trap/n128.txt",
+    "family": "trap",
+    "n": 128,
+    "m": 502,
+    "seed": 0,
+    "max_flow": 1518842
+  },
+  {
+    "path": "trap/n256.txt",
+    "family": "trap",
+    "n": 256,
+    "m": 1013,
+    "seed": 0,
+    "max_flow": 836696
+  },
+  {
+    "path": "trap/n512.txt",
+    "family": "trap",
+    "n": 512,
+    "m": 2048,
+    "seed": 0,
+    "max_flow": 1140248
+  },
+  {
+    "path": "trap/n1024.txt",
+    "family": "trap",
+    "n": 1024,
+    "m": 4104,
+    "seed": 0,
+    "max_flow": 768468
+  },
+  {
+    "path": "trap/n2048.txt",
+    "family": "trap",
+    "n": 2048,
+    "m": 8216,
+    "seed": 0,
+    "max_flow": 826041
+  },
+  {
+    "path": "trap/n4096.txt",
+    "family": "trap",
+    "n": 4096,
+    "m": 16443,
+    "seed": 0,
+    "max_flow": 85441
+  },
+  {
+    "path": "trap/n8192.txt",
+    "family": "trap",
+    "n": 8192,
+    "m": 32900,
+    "seed": 0,
+    "max_flow": 625000
+  }
+]
